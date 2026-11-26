@@ -1,14 +1,17 @@
 class AirPurifier {
+    //Instance variables
     String model;
     String serialNo;
     boolean power;
     int mode;
 
+    //Class variables
     static int modelCount;
     static int auto = 1;
     static int eco = 2;
     static int sleep = 3;
 
+    //Instance methods
     void turnOn() {
         power = true;
         IO.println("Power of "+model+serialNo+" is on");
@@ -35,11 +38,13 @@ class AirPurifier {
         }
     }
 
+    //Class methods
     static int TotalAirpurifier(){
         IO.println("We have "+modelCount+" Airpurifier");
         return modelCount;
     }
 
+    //Constructor
     AirPurifier(String model, String serialNo){
         if(!model.equals("Pro_max") && !model.equals("Pro") && !model.equals("Air")){
             IO.println("We only have 3 model -> Pro_max , Pro , Air");
