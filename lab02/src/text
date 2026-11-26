@@ -1,0 +1,19 @@
+Instance variables
+String model เก็บชื่อรุ่นของเครื่อง
+String serialNo เก็บหมายเลขเครื่อง
+boolean power เก็บค่าเครื่องกำลังทำงานหรือไม่ทำงาน
+int mode เก็บค่าโหมด
+
+Instance methods
+void turnOn() เปิดเครื่อง แล้วแสดงผลบนหน้าจอ
+void turnoff() ปิดเครื่อง แล้วแสดงผลบนหน้าจอ
+void setMode(int mode) set mode โดยเครื่องต้องเปิดอยู่และต้องมีโหมดตั้งแต่ 1-3 เท่านั้น และแสดงผลบนหน้าจอ
+
+Class variables
+static int modelCount เก็บจำนวน object ที่สร้างขึ้นทั้งหมด
+static int auto = 1 ค่าคงที่แทน Auto mode
+static int eco = 2 ค่าคงที่แทน Eco mode
+static int sleep = 3 ค่าคงที่แทน Sleep mode
+
+Class methods
+static int TotalAirpurifier() ทำหน้าที่ส่งค่าเครื่องกรองฝุ่นทั้งหมดที่มี และแสดงจำนวนเครื่องกรองฝุ่นทั้งหมด
